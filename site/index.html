@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mame Khady Laye Diaw | Développeuse Full-Stack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <p class="tag">Développeuse Full-Stack · orientée Backend</p>
+      <h1>Mame Khady Laye Diaw</h1>
+      <p class="lead">Je conçois des API robustes et des plateformes web, avec une spécialité :
+        l'intégration des paiements mobiles <strong>Wave</strong> et <strong>Orange Money</strong>.</p>
+      <p class="location">📍 Dakar, Sénégal</p>
+      <p class="location">🎓 Actuellement en Licence 3 Génie logiciel à l'Institut Supérieur d'Informatique (ISI)</p>
+      <div class="actions">
+        <a class="btn" href="#realisations">Voir mes réalisations</a>
+        <a class="btn ghost" href="#contact">Me contacter</a>
+      </div>
+      <p class="served-by">Servi par un conteneur Docker · port <span id="port"></span></p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="grid skills">
+        <div class="card">
+          <h3>Backend</h3>
+          <ul class="chips"><li>Laravel</li><li>Symfony</li><li>NestJS</li><li>Django</li><li>Spring Boot (en cours)</li></ul>
+        </div>
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul class="chips"><li>Angular</li><li>React</li><li>Blade</li></ul>
+        </div>
+        <div class="card">
+          <h3>Bases de données</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul>
+        </div>
+        <div class="card">
+          <h3>Réseau, sécurité, IoT</h3>
+          <ul class="chips"><li>Cisco CCNA 1-3</li><li>FortiGate</li><li>GLPI</li><li>KNX / ETS6</li><li>Raspberry Pi</li></ul>
+        </div>
+        <div class="card">
+          <h3>DevOps</h3>
+          <ul class="chips"><li>Docker</li><li>Git</li><li>Linux</li><li>Nginx / Apache</li></ul>
+        </div>
+        <div class="card highlight">
+          <h3>Paiement mobile</h3>
+          <ul class="chips"><li>Wave</li><li>Orange Money</li><li>API REST</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations">
+      <h2>Réalisations</h2>
+      <div class="grid projects">
+        <article class="card project">
+          <span class="badge">Fintech</span>
+          <h3>Djamono Pay</h3>
+          <p>Plateforme de paiement mobile inspirée de Wave : comptes, transferts et transactions.
+            Projet d'équipe.</p>
+          <p class="stack">Laravel 11 · MySQL</p>
+        </article>
+        <article class="card project">
+          <span class="badge">Énergie · IoT</span>
+          <h3>Sutura Énergie</h3>
+          <p>Plateforme de suivi de la consommation énergétique, avec collecte de données
+            depuis un Raspberry Pi.</p>
+          <p class="stack">React · Node.js · Raspberry Pi</p>
+        </article>
+        <article class="card project">
+          <span class="badge">E-commerce</span>
+          <h3>IOTICS</h3>
+          <p>Boutique en ligne sénégalaise de composants IoT et d'électronique.</p>
+          <p class="stack">Web full-stack</p>
+        </article>
+        <article class="card project">
+          <span class="badge">Industrie 4.0</span>
+          <h3>SmartFactory</h3>
+          <p>Solution industrielle présentée en équipe au SOCOCIM Innovation Challenge 2026.</p>
+          <p class="stack">IoT industriel</p>
+        </article>
+        <article class="card project">
+          <span class="badge">Paiement</span>
+          <h3>Intégrations Wave & Orange Money</h3>
+          <p>Conception d'API REST et intégration de paiements mobiles pour une startup e-santé
+            (Faj'ma ESANTÉ).</p>
+          <p class="stack">API REST · Paiement mobile</p>
+        </article>
+        <article class="card project">
+          <span class="badge">DevOps</span>
+          <h3>Ce site</h3>
+          <p>Un seul dossier, servi à l'identique par Nginx, Apache et Caddy sur des ports
+            différents grâce aux volumes Docker.</p>
+          <p class="stack">Docker · docker compose · bind mount</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Expérience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Développeuse freelance</h3>
+          <p class="meta">Indépendante · missions dont Sertec Ingénierie</p>
+          <p>Développement d'applications web et d'API pour différents clients.</p>
+        </li>
+        <li>
+          <h3>Support informatique et sécurité</h3>
+          <p class="meta">COSAMA (secteur maritime) · environ 18 mois</p>
+          <p>Support utilisateurs, gestion de parc avec GLPI, supervision, sécurité réseau avec FortiGate.</p>
+        </li>
+        <li>
+          <h3>Stagiaire développeuse</h3>
+          <p class="meta">Faj'ma ESANTÉ (startup e-santé)</p>
+          <p>API REST et intégration du paiement mobile.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="formation">
+      <h2>Formation et certifications</h2>
+      <div class="grid two">
+        <ul class="list">
+          <li><strong>Licence 3 Génie logiciel</strong> · Institut Supérieur d'Informatique (ISI) · en cours</li>
+          <li><strong>Formation Développeuse Full-Stack</strong> et IoT industriel · Simplon Sénégal</li>
+          <li><strong>DUT Réseaux, sécurité et IoT</strong> · ISEP Diamniadio</li>
+        </ul>
+        <ul class="list">
+          <li>Cisco CCNA 1, 2 et 3</li>
+          <li>Analyste cybersécurité (niveau 2)</li>
+          <li>Data Engineering</li>
+          <li>Java / Spring Boot (en cours)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card contact">
+        <p>Disponible pour des missions freelance et des opportunités en développement backend.</p>
+        <!-- À compléter avec tes vrais liens -->
+        <ul class="links">
+          <li><a href="mailto:mamekhadylayediaw@gmail.com">Email</a></li>
+          <li><a href="https://github.com/maakhady" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/mamekhady/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Mame Khady Laye Diaw · Servi depuis un volume Docker</p>
+  </footer>
+
+  <script>
+    // Affiche le port utilisé : preuve que le même site tourne sur plusieurs ports
+    document.getElementById('port').textContent = location.port || '80';
+  </script>
+</body>
+</html>
